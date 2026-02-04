@@ -1,6 +1,6 @@
 {
   "jira_id": "USER-103",
-  "repository": "YOUR-USERNAME/user-service",
+  "repository": "surojbera/user-service",
   "summary": "Reject negative ages in validation",
   "description": "The validate_age function currently only checks if age is greater than 150, but it accepts negative ages which are invalid. Ages should be in the range 0-150.",
   "acceptance_criteria": [
