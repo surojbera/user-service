@@ -1,0 +1,12 @@
+{
+  "jira_id": "USER-101",
+  "repository": "YOUR-USERNAME/user-service",
+  "summary": "Fix null pointer exception in email validation",
+  "description": "The validate_email function crashes with AttributeError when email is None. It should raise a ValidationError with a clear message instead of crashing.",
+  "acceptance_criteria": [
+    "When email is None, raise ValidationError with message 'Email is required'",
+    "When email is empty string, raise ValidationError",
+    "Valid emails continue to pass validation",
+    "Invalid email format continues to raise ValidationError"
+  ]
+}

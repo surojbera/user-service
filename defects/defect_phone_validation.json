@@ -1,0 +1,13 @@
+{
+  "jira_id": "USER-102",
+  "repository": "YOUR-USERNAME/user-service",
+  "summary": "Add phone number format validation",
+  "description": "The validate_phone function currently has no implementation and accepts any phone number string. It should validate phone numbers according to E.164 international format (e.g., +1234567890).",
+  "acceptance_criteria": [
+    "Validate phone number follows E.164 format (starts with +, followed by 1-15 digits)",
+    "Raise ValidationError for invalid phone format",
+    "Accept valid international phone numbers like +1234567890, +441234567890",
+    "Reject phone numbers without + prefix",
+    "Reject phone numbers with letters or special characters (except +)"
+  ]
+}
